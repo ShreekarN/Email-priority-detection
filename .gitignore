@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and local OAuth tokens
+.env
+credentials.json
+token.json
+backend/credentials.json
+backend/token.json
+
+# Local backups and experiment snapshots
+_backup_*/
+_snapshot_*/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Research / presentation assets (keep off GitHub)
+*.docx
+*.pptx
+*.pdf
+*.zip
+
+# Large local dataset caches (users add their own data)
+backend/datasets/raw/sample_maildir/
+backend/venv/

@@ -1,0 +1,15 @@
+flask
+scikit-learn
+transformers
+torch
+pandas
+numpy
+matplotlib
+seaborn
+python-dotenv
+sentence-transformers
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+flask-cors
+requests

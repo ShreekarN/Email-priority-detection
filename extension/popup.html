@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Priority AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Priority AI</h1>
+            <div class="status-dot" id="statusDot"></div>
+        </header>
+        
+        <div class="content">
+            <div id="resultCard" class="card hidden">
+                <div class="priority-badge" id="priorityLabel">---</div>
+                <div class="details">
+                    <p><strong>Confidence:</strong> <span id="confidence">0%</span></p>
+                    <p><strong>Reason:</strong> <span id="reason">N/A</span></p>
+                </div>
+            </div>
+            
+            <button id="analyzeBtn" class="primary-btn">Analyze Current Email</button>
+            <p class="footer-msg">Connects to Flask Backend (Localhost:5000)</p>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
